@@ -1,0 +1,1 @@
+https://cronitor.io/badges/9OQCG3/production/u3NzLjdAG-IfpTsFVznf4aSoLJ8/detailed.json
